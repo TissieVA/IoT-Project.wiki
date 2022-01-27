@@ -1,0 +1,1 @@
+The BLE documentation can be found on the wiki of the other repository: https://github.com/TissieVA/IoT-BLE/wiki
