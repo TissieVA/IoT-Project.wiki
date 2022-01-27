@@ -1,4 +1,3 @@
-# Frost Detector Mobile Application
 Our mobile application is built in Ionic Angular using the Capacitor native runtime. This allows the application to be deployed for Android as well as IOS.
 The Frost Detector mobile app is used to configure the time at which the Frost Detector device should do its daily reading. Furthermore, it is used to get notified of these daily readings and it checks if the windshield of the car equipped with a frost detector device is frozen or fogged up. A history of previous readings can also be seen in the readings history of the app.
 
