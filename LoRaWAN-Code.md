@@ -10,7 +10,9 @@ To start off our own LoRaWAN project we defined some variables which we will be 
 ## Main
 To start off the main function we call Initialize_platform which initializes the peripherals such as the UART, SPIO & GPIO handles. Next we initialize our battery monitoring and temperature and humidity chips. After this we initialize our Murata, threads and timers such as watchdog timer, LoRaWAN timer and other timers. Lastly we try to join the LoRaWAN network and start our kernel. 
 
-![main](https://github.com/TissieVA/IoT-Project/blob/master/Project/Wiki-Docs/images/main.jpg)
+![main1](https://github.com/TissieVA/IoT-Project/blob/master/Project/Wiki-Docs/images/main1.jpg)
+![main2](https://github.com/TissieVA/IoT-Project/blob/master/Project/Wiki-Docs/images/main2.jpg)
+
 
 ## Functions
 
