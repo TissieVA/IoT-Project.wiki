@@ -1,1 +1,1 @@
-The BLE documentation can be found on the wiki of the BLE repository: https://github.com/TissieVA/IoT-BLE/wiki
+The BLE documentation can be found on the wiki of the BLE repository: https://github.com/TissieVA/IoT-BLE/wiki/BLE
